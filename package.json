@@ -1,0 +1,10 @@
+{
+  "name": "hengwu-blog",
+  "private": true,
+  "version": "1.0.0",
+  "description": "蘅芜小记的博客网站静态项目",
+  "scripts": {
+    "build:posts": "node scripts/build-posts-json.mjs",
+    "check:posts": "node scripts/build-posts-json.mjs --check"
+  }
+}
