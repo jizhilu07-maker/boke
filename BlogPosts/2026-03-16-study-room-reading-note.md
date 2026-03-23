@@ -2,7 +2,7 @@
 title: 书房时间：在高频更新之外，给阅读一点慢速空间
 slug: study-room-reading-note
 category: 书房
-author: Crimson
+author: ACrimson
 date: 2026-03-16
 summary: 在效率叙事之外，保留一块不以产出为目标的阅读角落，是我维护写作耐力的方式。
 ---

@@ -44,7 +44,7 @@ function renderHome(posts) {
   if (count) {
     count.textContent = `当前共 ${posts.length} 篇文章，按时间倒序发布。`;
   }
-  container.innerHTML = posts.map((post, index) => createPostItemMarkup(post, index)).join("");
+  container.innerHTML = posts.map((post) => createPostItemMarkup(post)).join("");
 }
 
 function renderCategory(posts) {
@@ -81,7 +81,7 @@ function renderCategory(posts) {
   }
 
   container.innerHTML = filteredPosts
-    .map((post, index) => createPostItemMarkup(post, index))
+    .map((post) => createPostItemMarkup(post))
     .join("");
 }
 
@@ -124,9 +124,9 @@ function renderPost(posts) {
   `;
 }
 
-function createPostItemMarkup(post, index) {
+function createPostItemMarkup(post) {
   return `
-    <article class="post-item" style="--stagger:${index * 45}ms;">
+    <article class="post-item">
       <div class="post-main">
         <h2 class="post-title">
           <a href="post.html?slug=${encodeURIComponent(post.slug)}">${escapeHtml(post.title)}</a>

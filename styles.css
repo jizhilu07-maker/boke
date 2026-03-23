@@ -169,10 +169,6 @@ h1 {
   gap: 1.1rem 2rem;
   padding: 1.5rem 0 1.62rem;
   border-bottom: 1px solid var(--line);
-  opacity: 0;
-  transform: translateY(8px);
-  animation: list-in 360ms ease-out forwards;
-  animation-delay: var(--stagger, 0ms);
 }
 
 .post-main {
@@ -285,17 +281,6 @@ h1 {
   color: var(--text-faint);
   font-size: 0.84rem;
   letter-spacing: 0.02em;
-}
-
-@keyframes list-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
 
 @media (max-width: 760px) {
